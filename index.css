@@ -1,0 +1,86 @@
+html, body {
+    margin: auto;
+    padding: 0;
+    max-width: 375px;
+    height: 100%;
+    box-sizing: border-box;
+    background-color: #ededed;
+    font-family: "Source Sans Pro";
+}
+.header-container{
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 67px;
+    align-items: center;
+    padding: 0 12px;
+    justify-content: space-between;
+    margin-bottom: 0;
+    border-bottom: 1px solid #c6c6c6;
+}
+.header-container, .post-container, .post-info, ul{
+    display: flex;
+    background-color: #ffffff;
+}
+.post-container{
+    height: 35px;
+    flex-direction: row;
+    justify-content: flex-start;
+    padding: 10px;
+}
+h1{
+    font-size: 13px;
+    margin: 0;
+    padding-left: 10px;
+    padding-top: 4px;
+}
+.user-info p{
+    font-size: 12px;
+    margin: 0;
+    padding-left: 10px;
+}
+.post-image{
+    display: block;
+    width: 100%;
+    padding: 0;
+    background-color: #ffffff;
+}
+.logo{
+    width: 127px;
+}
+.avatar{
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 50%;
+}
+ul {
+    list-style: none;
+    justify-content: flex-start;
+    padding: 10px 0 10px 10px;
+    margin: 0;
+}
+.icons{
+    width: 23px;
+    padding-right: 10px;
+}
+.heart:hover, .comment:hover, .share:hover{
+    opacity: .6;
+}
+.footer-container{
+    background-color: #ffffff;
+}
+.post-info{
+    margin: 0;
+    flex-direction: column;
+    padding-left: 10px;
+}
+.post-info p{
+    font-size: 13px;
+    padding: 0 0 15px 0;
+    margin: 0;
+}
+.post-likes {
+    font-weight: bold;
+    font-size: 13px;
+}
+
